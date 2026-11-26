@@ -11,5 +11,5 @@
 @media(max-width:470px){.business{border-radius:17px}.window-index{display:none}.business-windowbar{font-size:9px}.business-detail-content li{grid-template-columns:44px 1fr;gap:12px}.business-icon{width:42px;height:42px;border-radius:11px}.business-icon svg{width:26px;height:26px}}
 
 /* The generated composition is decorative and remains fully visible at every size. */
-.hero-art{min-height:0;padding:0;display:block;background:#e6ddd8;overflow:hidden}
+.hero-art{min-height:0;padding:0;display:block;background:#f4f1eb;overflow:hidden}
 .hero-art img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
